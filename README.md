@@ -1,17 +1,69 @@
-This is your group repo for your final project for COGS108.
+# Music & Focus: The Effects of Background Music on Working Memory and Mood  
+**COGS 108: Data Science in Practice**
 
-This repository is private, and is only visible to the course instructors and your group mates; it is not visible to anyone else.
+## Project Overview
+This project investigates how different background music conditions affect **working memory performance** and **emotional and focus states**. Using experimental data collected from participants exposed to various music genres (Pop, Rap, EDM, Classical) and Silence, we analyze task accuracy and self-reported mood measures to understand whether music type significantly influences cognitive focus.
 
-Template notebooks for each component are provided. The numbers on the notebook filenames provides the order things are due.  See the syllabus for the due dates in your quarter.
+Our goal is to apply the full **data science process** from question formation and ethical considerations to statistical analysis and interpretation.
 
-You will be graded based solely on the numbered Jupyter notebooks in this repository.  You will recieve your grade and feedback on how to improve via GitHub Issues on this repository. 
+## Research Questions
+1. Does background music genre significantly affect **working memory performance**?
+2. Are **instrumental music genres** associated with better task performance than lyrical music?
+3. Does background music influence **mood**, as measured by PANAS scores?
+4. How do individual differences and experimental limitations shape our conclusions?
 
-We have created a suggested organization for your repo, including directory structures for storing `./data`, `./results`, and for creating `./modules` that your notebooks can import. 
 
-Its worth noting that `./data` is for storing local copies of the data, but by default this repo is configured to **not** allow you to store common datafiles in GitHub.  This is because GitHub has low limits on maximum file and repo size.  So instead you would download your data direct from its original provider or from your personal cloud storage. There are scripts inside some of the notebooks to download data from any URL to `./data`.  If you wish to remove this limitation and store small data files directly in your GitHub you should edit your `.gitignore` file.
+## Hypotheses
+- Instrumental music (Classical, EDM) will lead to **higher task accuracy** than lyrical music (Pop, Rap).
+- Silence will fall between instrumental and lyrical conditions.
+- Mood effects will vary by genre, with music generally increasing positive affect compared to silence.
 
-But this is *your* repo. You are free to manage the repo as you see fit, edit this README, add data files anywhere you want, etc. So long as there are the four numbered Jupyter notebooks in place on the due dates with the required information, the rest is up to you. 
+## 📂 Dataset Description
+The dataset includes:
+- **Digit span task performance** (number correct)
+- **Music condition** (Pop, Rap, EDM, Classical, Silence)
+- **PANAS scores** (Positive Affect, Negative Affect)
+- **Participant-level metadata** (when applicable)
 
-At the final project date there is an option to make your final project visible to others.  If you choose this option your repo will become publicly visible. 
+Data were cleaned, merged, and analyzed using Python.
 
-Also, you are encouraged to share this project after the course and to add it to your portfolio. If your repo is public you may fork it. If it is private you may follow [these instructions](https://docs.google.com/document/d/1_PP-vlsyWjNegGGsmeDB5B-ltjYW1Db14q9dx3HM9e4/edit?usp=sharing)
+
+## Methods & Analysis
+### Exploratory Data Analysis (EDA)
+- Distribution plots and summary statistics by music condition
+- Identification of variance differences and potential confounds
+
+### Statistical Tests
+- **One-way ANOVA** to test differences in working memory performance across music conditions
+- **One-way ANOVA** for PANAS scores
+- Post-hoc comparisons where appropriate
+- Effect size interpretation to contextualize statistical significance
+
+## Deployment & Reproducibility
+- All analysis code and figures are version-controlled on GitHub.
+- The project can be rerun end-to-end using the provided notebooks/scripts.
+- If issues arise, prior versions can be restored using Git history.
+
+## Key Findings (Summary)
+- Music genre showed **modest differences** in working memory performance.
+- Instrumental music tended to perform slightly better on average, but effects were not uniformly strong.
+- Mood effects varied and did not always align with performance outcomes.
+- Results highlight how **context, variability, and experimental design** shape interpretations in data science.
+- 
+
+## Limitations & Future Work
+- Small and uneven sample sizes across conditions
+- Short task duration may not reflect real-world focus
+- Future studies could include:
+  - Larger, more diverse samples
+  - Longitudinal focus tasks
+  - Personal music preference as a covariate
+
+## Technologies Used
+- Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn)
+- Jupyter Notebooks
+- Git/GitHub
+
+
+## Acknowledgements
+This project was completed as part of **COGS 108: Data Science in Practice** at UC San Diego.  

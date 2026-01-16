@@ -18,7 +18,7 @@ Our goal is to apply the full **data science process** from question formation a
 - Silence will fall between instrumental and lyrical conditions.
 - Mood effects will vary by genre, with music generally increasing positive affect compared to silence.
 
-## 📂 Dataset Description
+## Dataset Description
 The dataset includes:
 - **Digit span task performance** (number correct)
 - **Music condition** (Pop, Rap, EDM, Classical, Silence)
